@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter');
+
+.root {
+	-fx-font-family: "Inter", sans-serif;
+}
+
+.tab-pane {
+	-fx-padding: -1;
+}
+
+SplitPane, ListView, .list-cell, .scroll-bar, .corner, .tab:selected {
+	-fx-background-color: #40513B;
+	
+}
+
+/*SplitPane,  .list-cell, .scroll-bar, .corner, .tab:selected {
+	-fx-border-right-color: black;
+	-fx-border-style: solid;
+	}
+*/
+.split-pane-divider, .tab {
+	-fx-background-color: #609966;
+}
+
+.scroll-bar:vertical {
+	-fx-pref-width: 1.12em;
+}
+
+.scroll-bar:horizontal {
+	-fx-pref-height: 1.12em;
+}
+
+.increment-button, .decrement-button {
+	-fx-pref-width: 0;
+	-fx-pref-height: 0;
+}
+
+.increment-arrow, .decrement-arrow {
+	-fx-shape: " ";
+	-fx-pref-width: 0;
+	-fx-pref-height: 0;
+}
+
+.thumb, Button, TextField, PasswordField, .tab {
+	-fx-background-radius: 0;
+}
+
+.thumb, Button {
+	-fx-background-color: #EDF1D6;
+}
+
+ .tab-header-background {
+	-fx-background-color: transparent;
+}
+
+.thumb {
+	-fx-background-insets: 0.5;
+}
+
+.list-cell, TextField, PasswordField, Button {
+	-fx-font-size: 1.15em;
+}
+
+.list-cell, Label, TextField, PasswordField {
+	-fx-text-fill: #EDF1D6;
+}
+
+.list-cell:selected, GridPane {
+	-fx-background-color: #609966;
+}
+
+GridPane {
+	-fx-padding: 0 2em;
+}
+
+Label {
+	-fx-font-size: 1.2em;
+}
+
+TextField, PasswordField {
+	-fx-background-color: #9DC08B;
+}
+
+VBox TextField {
+  -fx-background-color: #609966;
+}
+
+.combo-box-popup > .list-view {
+	-fx-pref-width: 250;
+	-fx-pref-height: 250;
+}
+
+ImageView {
+	-fx-cursor: HAND;
+	-fx-max-width: 64px;
+	-fx-max-height: 64px;
+}

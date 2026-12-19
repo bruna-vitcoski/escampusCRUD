@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+
+<TabPane stylesheets="@../styles/Styles.css" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.ifrs.escampusCRUD.Controllers.EscampusController">
+  <tabs>
+    <Tab text="Usuário">
+        <content>
+            <fx:include fx:id="usuario" source="Usuario.fxml" />
+        </content>
+    </Tab>
+    <Tab onSelectionChanged="#abaProduto" text="Produto">
+        <content>
+            <fx:include fx:id="produto" source="Produto.fxml" />
+        </content>
+    </Tab>
+  </tabs>
+</TabPane>
